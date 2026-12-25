@@ -1,22 +1,8 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Jemelrey Abastillas, Computer Engineering student" width="100%" />
-
-<br />
-
-**Computer Engineering Student · Philippines 🇵🇭**
-
-*Building intelligent systems where software meets hardware.*
-
-[Projects](#-featured-projects) &nbsp;•&nbsp; [Toolbox](#-toolbox) &nbsp;•&nbsp; [Currently learning](#-currently-learning)
+<img src="assets/card.svg" alt="Jemelrey Abastillas, Computer Engineering student in the Philippines, with a toolbox of languages, AI, web and hardware skills" width="100%" />
 
 </div>
-
----
-
-## 👋 About me
-
-I'm working toward becoming an **AI/ML Engineer specializing in Robotics and Intelligent Systems**. I like projects where a model leaves the notebook and does something in the real world, through a camera, a sensor or a microcontroller.
 
 ## 🚀 Featured projects
 
@@ -58,37 +44,3 @@ flowchart LR
 </td>
 </tr>
 </table>
-
-## 🧰 Toolbox
-
-<div align="center">
-
-**Languages**<br />
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,java,rust" alt="Python, C, C++, JavaScript, TypeScript, Java, Rust" />
-
-**AI and vision**<br />
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="PyTorch, TensorFlow, OpenCV" />
-
-**Web and backend**<br />
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,tailwind" alt="React, Next.js, Node.js, Express, MongoDB, Tailwind" />
-
-**Hardware and tools**<br />
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,git,docker,vscode" alt="Arduino, Raspberry Pi, Linux, Git, Docker, VS Code" />
-
-</div>
-
-## 🌱 Currently learning
-
-| 🤖 AI | ⚙️ Engineering | 🔌 Hardware |
-|:--|:--|:--|
-| Deep learning | System design | Embedded AI |
-| Computer vision | Backend architecture | IoT systems |
-| CUDA | Robotics | Microcontrollers |
-
----
-
-<div align="center">
-
-<img src="assets/footer.svg" alt="" width="100%" />
-
-</div>
