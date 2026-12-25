@@ -42,14 +42,17 @@ Transfer learning with a frozen ResNet-18 backbone and a custom classification h
 <tr>
 <td colspan="2" valign="top">
 
-### 🔥 AI Smoke Detection System
-A safety monitoring system that joins embedded hardware and machine learning.
+### 📷 RetroCam
+A digital camera built on the ESP32-CAM, with a TFT viewfinder, a physical shutter button and photo saving to an SD card.
 
-`ESP32` `Python` `Machine Learning` `GSM` `IoT` `Dashboard`
+`ESP32-CAM` `OV3660` `ST7735 TFT` `SD card` `C/C++`
 
 ```mermaid
 flowchart LR
-    A[Sensors] --> B[ESP32] --> C[ML model] --> D[Prediction] --> E[Alert system]
+    A[OV3660 sensor] --> B[ESP32-CAM]
+    C[Shutter button] --> B
+    B --> D[TFT viewfinder]
+    B --> E[SD card]
 ```
 
 </td>
