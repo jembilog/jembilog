@@ -44,3 +44,14 @@ flowchart LR
 </td>
 </tr>
 </table>
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jembilog&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jembilog&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=jembilog&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
